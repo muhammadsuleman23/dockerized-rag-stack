@@ -141,15 +141,6 @@ docker compose ps
 | API Health Check | http://localhost:8000/health |
 | Qdrant Dashboard | http://localhost:6333/dashboard |
 
-### AWS EC2 Deployment
-
-| Service | URL |
-|---|---|
-| FastAPI Swagger UI | http://3.81.230.28:8000/docs |
-| API Health Check | http://3.81.230.28:8000/health |
-
-**Note:** AWS access is restricted to the configured administrator IP address. The EC2 public IP may change if the instance is stopped and restarted without an Elastic IP.
-
 ## API Endpoints
 
 | Method | Endpoint | Description |
@@ -208,7 +199,7 @@ The Docker publishing workflow:
 
 **Docker Hub Repository:**
 
-https://hub.docker.com/repository/docker/muhammadsuleman23/dockerized-rag-stack
+https://hub.docker.com/r/muhammadsuleman23/dockerized-rag-stack
 
 ## AWS EC2 Deployment
 
